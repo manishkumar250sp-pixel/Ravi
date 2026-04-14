@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Ravi!</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;600;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+
+<body>
+
+    <!-- Animated Organic Background -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- SLIDESHOW CONTAINER -->
+    <div id="presentation">
+
+        <!-- Slide 1: Welcome -->
+        <section class="slide active-slide" id="slide-1">
+            <div class="hero-content">
+                <h2 class="sub-title">15 / 04 / 2026</h2>
+                <h1 class="glitch" data-text="HAPPY BIRTHDAY">HAPPY BIRTHDAY</h1>
+                <h1 class="name-highlight">RAVI</h1>
+                <p class="tagline">Welcome to the journey. Let's make this day unforgettable.</p>
+                <button class="nav-btn glow-on-hover" onclick="goToSlide(2)">NEXT PAGE &raquo;</button>
+            </div>
+        </section>
+
+        <!-- Slide 2: Real Cake Interactive -->
+        <section class="slide" id="slide-2">
+            <div class="section-title">
+                <h2>Make a Wish</h2>
+            </div>
+
+            <!-- Real Cake Split-Simulation -->
+            <div class="real-cake-wrapper">
+                <!-- We load the hyper-realistic generated cake twice, rendering each half -->
+                <img src="assets/cake.jpg" alt="Cake Left" class="cake-half left-half" id="cake-left">
+                <img src="assets/cake.jpg" alt="Cake Right" class="cake-half right-half" id="cake-right">
+
+                <div class="glow-underneath"></div>
+            </div>
+
+            <button id="cut-cake-btn" class="nav-btn glow-on-hover style-cut">CUT THE REAL CAKE</button>
+
+            <div id="wish-message" class="hidden-message window-glass">
+                <h3>Cake Cut successfully!</h3>
+                <p>May your future be as fast and sleek as a supercar, and your achievements as high as the mountains
+                    you love.</p>
+                <button class="nav-btn glow-on-hover" onclick="goToSlide(3)" style="margin-top: 15px;">SEE MEMORIES
+                    &raquo;</button>
+            </div>
+        </section>
+
+        <!-- Slide 3: Gallery -->
+        <section class="slide" id="slide-3">
+            <div class="section-title">
+                <h2>Our Best Moments</h2>
+                <p class="instruction">Enjoy 🤩🐱🧸Ravi🐻</p>
+            </div>
+
+            <div class="gallery-3d-grid">
+                <!-- Item 1 -->
+                <div class="gallery-item glass-card">
+                    <div class="image-wrapper">
+                        <img src="assets/photo1.jpeg" alt="Ravi Memory 1" class="animated-photo"
+                            onerror="this.src='assets/photo1.png'">
+                    </div>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="gallery-item glass-card">
+                    <div class="image-wrapper">
+                        <img src="assets/photo2.jpeg" alt="Ravi Memory 2" class="animated-photo"
+                            onerror="this.src='assets/photo2.png'">
+                    </div>
+                </div>
+                <div class="gallery-item glass-card">
+                    <div class="image-wrapper">
+                        <img src="assets/photo3.jpeg" alt="Ravi Memory 2" class="animated-photo"
+                            onerror="this.src='assets/photo2.png'">
+                    </div>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="gallery-item glass-card">
+                    <div class="image-wrapper video-wrapper">
+                        <!-- Autoplaying looping video for constant motion -->
+                        <video src="assets/video1.mp4" class="animated-photo" autoplay loop muted playsinline></video>
+                    </div>
+                </div>
+
+                <!-- Item 4 -->
+                <div class="gallery-item glass-card">
+                    <div class="image-wrapper">
+                        <video src="assets/video2.mp4" alt="Ravi Memory 3" class="animated-photo" autoplay loop muted
+                            playsinline></video>
+                        onerror="this.src='assets/photo3.png'">
+                    </div>
+                </div>
+            </div>
+
+            <br>
+            <button class="nav-btn glow-on-hover" onclick="goToSlide(1)">BACK TO START</button>
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
